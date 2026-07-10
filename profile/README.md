@@ -37,7 +37,7 @@ Project Fathom is committed to **non-invasive research only**. No physical conta
 
 | Repo | What's in it |
 |---|---|
-| **[fathom-context](https://github.com/Project-Fathom/fathom-context)** | Operational PAM context layer — vessel traffic, weather, tides, sea state, daylight — for partner-site situational awareness |
+| **[Lookout](https://github.com/Project-Fathom/Lookout)** | Operational PAM context layer — vessel traffic, weather, tides, sea state, daylight — for partner-site situational awareness |
 | **[fathom-detect](https://github.com/Project-Fathom/fathom-detect)** | Orca-call detection pipeline for duty-cycled passive acoustic recordings |
 
 ## Learn more
